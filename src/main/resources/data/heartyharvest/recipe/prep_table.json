@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bowl",
+    "I": "minecraft:iron_ingot",
+    "P": "#minecraft:planks"
+  },
+  "pattern": [
+    "BI",
+    "PP",
+    "PP"
+  ],
+  "result": {
+    "id": "heartyharvest:prep_table"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "experience": 0.35,
+  "ingredient": "heartyharvest:corn",
+  "result": {
+    "id": "heartyharvest:roasted_corn"
+  },
+  "cookingtime": 600
+}

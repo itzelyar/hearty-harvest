@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "heartyharvest:food_pot"
+        }
+      ]
+    }
+  ],
+  "random_sequence": "heartyharvest:blocks/food_pot"
+}

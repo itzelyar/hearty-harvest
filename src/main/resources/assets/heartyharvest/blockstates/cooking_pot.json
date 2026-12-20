@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "heated=false": {
+      "model": "heartyharvest:block/cooking_pot"
+    },
+    "heated=true": {
+      "model": "heartyharvest:block/cooking_pot_heated"
+    }
+  }
+}

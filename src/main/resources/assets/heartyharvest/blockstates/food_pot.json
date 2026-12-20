@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "fill=0": {
+      "model": "heartyharvest:block/food_pot"
+    },
+    "fill=1": {
+      "model": "heartyharvest:block/food_pot_fill1"
+    },
+    "fill=2": {
+      "model": "heartyharvest:block/food_pot_fill2"
+    },
+    "fill=3": {
+      "model": "heartyharvest:block/food_pot_fill3"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[65,)"
+license="MIT"
+
+[[mods]]
+modId="heartyharvest"
+version="1.0.0"
+displayName="Hearty Harvest"
+authors="itzelyar"
+description='''A farming update: tomatoes, lettuce, onions and corn, a Prep Table to combine foods,
+a Cooking Pot with a recipe book, Food Pots to store food, and the Replanting enchantment.'''
+
+[[dependencies.heartyharvest]]
+    modId="forge"
+    mandatory=true
+    versionRange="[65,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.heartyharvest]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[26.2,26.3)"
+    ordering="NONE"
+    side="BOTH"

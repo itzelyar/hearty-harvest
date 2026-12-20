@@ -1,0 +1,22 @@
+{
+  "anvil_cost": 2,
+  "description": {
+    "translate": "enchantment.heartyharvest.replanting"
+  },
+  "effects": {},
+  "max_cost": {
+    "base": 65,
+    "per_level_above_first": 0
+  },
+  "min_cost": {
+    "base": 15,
+    "per_level_above_first": 0
+  },
+  "max_level": 1,
+  "primary_items": "#minecraft:hoes",
+  "supported_items": "#minecraft:hoes",
+  "slots": [
+    "mainhand"
+  ],
+  "weight": 5
+}
