@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "heartyharvest:block/prep_table_top",
+    "side": "heartyharvest:block/prep_table_side",
+    "bottom": "heartyharvest:block/prep_table_bottom"
+  }
+}
