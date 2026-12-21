@@ -28,7 +28,13 @@ public class CookingPotBlockEntity extends BlockEntity implements MenuProvider {
     public static final int RESULT_SLOT = 7;
     public static final int COOK_TIME = 200;
 
-    final SimpleContainer items = new SimpleContainer(SLOTS);
+    final SimpleContainer items = new SimpleContainer(SLOTS) {
+        @Override
+        public void setChanged() {
+            super.setChanged();
+            CookingPotBlockEntity.this.setChanged(); // save the pot when its items change
+        }
+    };
     private int progress;
     private boolean heated;
 
@@ -40,7 +46,6 @@ public class CookingPotBlockEntity extends BlockEntity implements MenuProvider {
 
     public CookingPotBlockEntity(BlockPos pos, BlockState state) {
         super(HeartyHarvest.COOKING_POT_BE.get(), pos, state);
-        items.addListener(c -> setChanged());
     }
 
     public SimpleContainer getItems() {
