@@ -36,9 +36,16 @@
   "itemGroup.heartyharvest": "Hearty Harvest",
   "container.heartyharvest.prep_table": "Prep Table",
   "container.heartyharvest.cooking_pot": "Cooking Pot",
-  "gui.heartyharvest.recipes": "Recipes",
   "gui.heartyharvest.needs_heat": "Needs heat below: campfire, fire, magma, lava or a lit furnace",
   "message.heartyharvest.food_pot.empty": "Food Pot: empty. Right-click with food to fill it",
   "message.heartyharvest.food_pot.contents": "Food Pot: %s / %s %s",
-  "enchantment.heartyharvest.replanting": "Replanting"
+  "enchantment.heartyharvest.replanting": "Replanting",
+  "gui.heartyharvest.search": "Search...",
+  "gui.heartyharvest.no_recipes": "No recipes found",
+  "gui.heartyharvest.tab.all": "All recipes",
+  "gui.heartyharvest.tab.bowls": "Soups & bowls",
+  "gui.heartyharvest.tab.meals": "Meals",
+  "gui.heartyharvest.tab.snacks": "Snacks",
+  "gui.heartyharvest.show_craftable": "Showing all. Click to show only what you can make",
+  "gui.heartyharvest.show_all": "Showing what you can make. Click to show all"
 }

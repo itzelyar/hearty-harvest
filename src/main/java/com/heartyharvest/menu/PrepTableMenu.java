@@ -19,7 +19,7 @@ import net.minecraft.world.item.ItemStack;
 public class PrepTableMenu extends AbstractContainerMenu {
     public static final int INPUTS = 5;
     public static final int RESULT = 5;
-    private static final int INV_START = 6, INV_END = 42;
+    public static final int INV_START = 6, INV_END = 42;
 
     private final SimpleContainer grid = new SimpleContainer(INPUTS) {
         @Override

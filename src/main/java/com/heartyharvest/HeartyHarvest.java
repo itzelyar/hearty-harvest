@@ -160,5 +160,6 @@ public final class HeartyHarvest {
         MENUS.register(modBusGroup);
         TABS.register(modBusGroup);
         ModEvents.register();
+        net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent.getBus(modBusGroup).addListener(event -> com.heartyharvest.network.Network.init());
     }
 }

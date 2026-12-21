@@ -17,7 +17,9 @@ import net.minecraft.world.item.Items;
 /** Cooking Pot: 6 ingredient slots (2 rows of 3), a bowl slot and a result slot. */
 public class CookingPotMenu extends AbstractContainerMenu {
     private static final int POT_SLOTS = CookingPotBlockEntity.SLOTS;
-    private static final int INV_START = POT_SLOTS, INV_END = POT_SLOTS + 36;
+    public static final int INV_START = POT_SLOTS, INV_END = POT_SLOTS + 36;
+    public static final int INGREDIENTS = CookingPotBlockEntity.BOWL_SLOT; // menu slots 0-5
+    public static final int BOWL = CookingPotBlockEntity.BOWL_SLOT;
 
     private final Container pot;
     private final ContainerData data;

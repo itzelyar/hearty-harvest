@@ -45,7 +45,13 @@ An iron pot. Put it **on top of heat**: a lit campfire, fire, a magma block, lav
 **Recipe:** iron ingots in a U shape with a bucket in the middle.
 
 ### Recipe book
-The Cooking Pot and the Prep Table both have a **book button**. Click it to open the recipe book on the left: every recipe with its ingredients. Recipes you can make right now (you have everything) are **green**. Scroll with the mouse wheel or the arrows, and hover an item to see its name.
+The Cooking Pot and the Prep Table both have a **green book button**. Click it to open a recipe book that works like the vanilla one:
+- **Tabs** on the left: All, Soups & bowls, Meals, Snacks.
+- **Search box** at the top: type to find a recipe by name.
+- **Filter button** (top right): switch between all recipes and only the ones you can make right now.
+- **Recipe grid**: **green** means you have everything, **red** means something's missing. Hover to see the name.
+- **Click a recipe** and its ingredients move from your inventory into the slots for you (and a bowl into the bowl slot). If you're missing something, a see-through preview of the recipe shows in the slots instead.
+- Page arrows at the bottom, or scroll the mouse wheel.
 
 ## Food Pot
 A clay pot you place as a block and fill with food: up to **256 of one kind** (4 stacks).
